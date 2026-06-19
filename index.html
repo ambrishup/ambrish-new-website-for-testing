@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambrish Mishra | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Ambrish Mishra, a premium Software Engineer and Web Developer specializing in scalable digital experiences, clean code, and innovative solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div id="scroll-progress"></div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AM<span>.</span></a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="reveal">Hi, I'm <span class="gradient-text">Ambrish Mishra</span></h1>
+                <h2 class="typing-text-container">
+                    <span class="typing-text" data-words='["Software Engineer", "Web Developer", "Problem Solver"]'></span><span class="cursor">|</span>
+                </h2>
+                <p class="reveal">I build modern, scalable, and user-friendly digital experiences with clean code and innovative solutions.</p>
+                <div class="hero-ctas reveal">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#projects" class="btn btn-secondary">Contact Me</a>
+                    <a href="#" class="btn btn-outline" download><i class="fas fa-download"></i> Resume</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="image-glowing-border">
+                    <div class="profile-placeholder">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Engineering Digital Excellence</h3>
+                    <p>I am a passionate Software Engineer focused on crafting exceptional digital solutions that marry robust backend logic with clean, intuitive user interfaces. With a core focus on innovative web application ecosystems, my engineering workflow centers on architectural efficiency, web standards, and modern performance optimization.</p>
+                    <p>Driven by complex problem-solving scenarios, I bridge technical constraints with user-centric UI aesthetics to deliver functional apps built for modern scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="95">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>HTML5</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="90">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>CSS3</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="88">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>JavaScript</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="92">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>Responsive Web Design</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="85">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>Git & GitHub</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="80">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>UI/UX Design</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="90">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>Frontend Development</h4>
+                </div>
+                <div class="skill-card glass">
+                    <div class="progress-circle" data-progress="87">
+                        <svg><circle cx="50" cy="50" r="45"></circle><circle cx="50" cy="50" r="45" class="progress-bar"></circle></svg>
+                        <span class="progress-value">0%</span>
+                    </div>
+                    <h4>Problem Solving</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Services Provided</h2>
+            <div class="services-grid">
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Website Development</h3>
+                    <p>End-to-end full-stack web architectures developed securely with scalable system features tailored to specific metrics.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Frontend Development</h3>
+                    <p>Building high-performance client applications emphasizing accessibility, rendering speed, and dynamic behaviors.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Responsive Design</h3>
+                    <p>Ensuring fluid multi-platform consistency down to custom device dimensions utilizing systematic UI break layouts.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Portfolio Websites</h3>
+                    <p>Ultra-fast premium digital landing systems optimizing narrative impact to distinguish personal and executive brands.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Landing Pages</h3>
+                    <p>High conversion, pixel-perfect tactical campaign spaces targeting enhanced engagement and performance optimization.</p>
+                </div>
+                <div class="service-card glass">
+                    <div class="service-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Website Maintenance</h3>
+                    <p>Continuous runtime audits, codebase migrations, feature integrations, and constant optimization cycles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Enterprise Core Platform</h3>
+                        <p>A cloud infrastructure analytics module targeting sub-second parsing across dynamic dataspaces.</p>
+                        <div class="tech-tags">
+                            <span>Vanilla JS</span>
+                            <span>CSS Grid</span>
+                            <span>API Integration</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-img-placeholder">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Core Framework</h3>
+                        <p>High-efficiency client interface utilizing state managers built asynchronously for lightning interactions.</p>
+                        <div class="tech-tags">
+                            <span>HTML5 APIs</span>
+                            <span>Modular CSS</span>
+                            <span>SPA Architecture</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn-link"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="timeline-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Experience & Education</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content glass">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3>Senior Software Engineer</h3>
+                        <h4>Tech Global Solutions</h4>
+                        <p>Architecting enterprise web systems, steering code governance structures, and configuring fast-rendering modular applications.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content glass">
+                        <span class="timeline-date">2022 - 2024</span>
+                        <h3>Software Developer</h3>
+                        <h4>Innovate Tech Delhi</h4>
+                        <p>Configured responsive interfaces, scaled cross-platform digital spaces, and reduced rendering bottlenecks across major platforms.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content glass">
+                        <span class="timeline-date">2018 - 2022</span>
+                        <h3>B.Tech in Computer Science</h3>
+                        <h4>Technical University</h4>
+                        <p>Deep foundational studies in discrete computational mathematical paradigms, object algorithms, and scalable network architectures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="achievements-section scroll-reveal">
+        <div class="container">
+            <div class="achievements-grid">
+                <div class="counter-box glass">
+                    <div class="counter" data-target="40">0</div>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="counter-box glass">
+                    <div class="counter" data-target="25">0</div>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="counter-box glass">
+                    <div class="counter" data-target="4">0</div>
+                    <p>Years of Experience</p>
+                </div>
+                <div class="counter-box glass">
+                    <div class="counter" data-target="15">0</div>
+                    <p>Technologies Learned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Client Feedback</h2>
+            <div class="testimonial-slider glass">
+                <div class="testimonial-container">
+                    <div class="testimonial-item active">
+                        <p class="review">"Ambrish converted our complicated business metrics into an elegant interface that runs incredibly fast across every viewport imaginable. Extremely clean structural code execution."</p>
+                        <h4 class="client-name">Tech Director, FinStream</h4>
+                    </div>
+                    <div class="testimonial-item">
+                        <p class="review">"Highly precise systems engineering. His focus on micro-performance metrics and elegant architectural structure elevated our product launch timelines perfectly."</p>
+                        <h4 class="client-name">Founder, Nebula Labs</h4>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="info-card glass">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8299360816</p>
+                        </div>
+                    </div>
+                    <div class="info-card glass">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Delhi, India</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/918299360816" target="_blank" class="whatsapp-btn glass">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form-container glass">
+                    <form id="portfolio-contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 Ambrish Mishra. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="social-links">
+                <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
